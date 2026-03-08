@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+    <body>
+        <h1>Calculator</h1>
+        <p id="calc"></p>
+        <script>
+            var a = 5;
+            var b = 10;
+            var z = a + b;
+            var x = a * b;
+            var y = a / b;
+            var w = a - b;
+            var v = a % b;
+            var f = a ** b;
+            var result = "Addition: " + z + "<br>" +
+                         "Multiplication: " + x + "<br>" +
+                         "Division: " + y + "<br>" +
+                         "Subtraction: " + w + "<br>" +
+                            "Modulus: " + (a % b) + "<br>" +
+                            "Exponentiation: " + f;
+            var booleanResult = (a > b) + "<br>" +
+                                (a < b) + "<br>" +
+                                (a === b) + "<br>" +
+                                (a !== b);
+            document.getElementById("calc").innerHTML = result + "<br>" + booleanResult;
+        </script>
+    </body>
+</html>
